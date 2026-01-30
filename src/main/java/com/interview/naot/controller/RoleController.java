@@ -1,8 +1,10 @@
 package com.interview.naot.controller;
 
 
+import com.interview.naot.dto.RolePermissionDto;
 import com.interview.naot.dto.RoleRequestDto;
 import com.interview.naot.dto.RoleResponseDto;
+import com.interview.naot.model.Role;
 import com.interview.naot.service.RoleService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -20,7 +22,7 @@ public class RoleController {
     private final RoleService service;
 
     @PostMapping("/addrole")
-    public RoleResponseDto addRole(@RequestBody RoleRequestDto dto){
+    public Role addRole(@RequestBody RolePermissionDto dto){
         return service.addRole(dto);
     }
 }
